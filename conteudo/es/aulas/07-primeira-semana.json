@@ -173,17 +173,17 @@
       "links": [
         {
           "t": "Lista de verificación de uso",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/es/checklists/uso.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula7/es/checklists/uso.md",
           "icone": "arquivo"
         },
         {
           "t": "Guía para la primera semana",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/es/checklists/primeira-semana.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula7/es/checklists/primeira-semana.md",
           "icone": "arquivo"
         },
         {
           "t": "Catálogo de rutinas",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/es/rotinas/catalogo.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula7/es/rotinas/catalogo.md",
           "icone": "arquivo"
         }
       ]

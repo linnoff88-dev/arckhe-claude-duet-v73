@@ -1,36 +1,36 @@
 {
   "id": "claude-duet-v73",
   "lang": "es",
-  "url": "https://inematds.github.io/claude-duet-v73/es/",
+  "url": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/es/",
   "nome": "Claude Duet",
   "sub": "Tu asistente, contigo al mando",
   "volta": {
-    "t": "INEMA.CLUB",
-    "href": "https://inema.club/"
+    "t": "ARCKHÉ AI",
+    "href": "https://arckhe/"
   },
   "lado_card": {
     "rot": "Kit gratuito",
     "t": "Plantillas para usar en Duet",
     "texto": "Hazte una entrevista, define qué requiere tu aprobación y prueba tu primera rutina.",
     "link": "Abrir el kit",
-    "href": "https://inematds.github.io/claude-duet-kit/guia/",
-    "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
-    "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
+    "href": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/",
+    "href_en": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/en/",
+    "href_es": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/es/"
   },
-  "rodape": "INEMA.CLUB · contenido abierto y gratuito · formato INEMA Learning v7.3",
+  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ AI Learning v7.3",
   "videos": {},
   "inicio": {
-    "kicker": "Curso gratuito · INEMA Learning",
+    "kicker": "Curso gratuito · ARCKHÉ AI Learning",
     "titulo": "Haz que Claude Duet trabaje por ti con reglas claras de aprobación",
     "lead": "Quieres quitarte los pendientes de la cabeza sin delegar decisiones importantes. En siete clases, enséñale a Claude Duet dónde buscar, qué preparar y cuándo pedirte autorización. Empieza con un borrador y revisa cómo te fue la primera semana.",
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Abrir la guía del kit",
-      "href": "https://inematds.github.io/claude-duet-kit/guia/",
-      "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
-      "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
+      "href": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/",
+      "href_en": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/en/",
+      "href_es": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/es/"
     },
-    "capa_alt": "Claude Duet · INEMA.CLUB. Un cuaderno, una lista de verificación con llave y un calendario representan el contexto, las reglas y la rutina.",
+    "capa_alt": "Claude Duet · ARCKHÉ AI. Un cuaderno, una lista de verificación con llave y un calendario representan el contexto, las reglas y la rutina.",
     "numeros": [
       {
         "v": "7",
@@ -199,7 +199,7 @@
   },
   "icone": "chat",
   "kit": {
-    "repo": "inematds/claude-duet-kit",
+    "repo": "linnoff88-dev/claude-duet-kit",
     "local": "~/projetos/claude-duet-kit"
   },
   "mapa": {

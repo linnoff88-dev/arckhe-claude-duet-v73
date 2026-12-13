@@ -177,12 +177,12 @@
       "links": [
         {
           "t": "Entrevista lista",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/es/prompts/entrevista.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula3/es/prompts/entrevista.md",
           "icone": "arquivo"
         },
         {
           "t": "Tabla de fuentes",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/es/prompts/mapa-onde-mora.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula3/es/prompts/mapa-onde-mora.md",
           "icone": "arquivo"
         }
       ]

@@ -207,17 +207,17 @@
       "links": [
         {
           "t": "Skill Promesas de la semana",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/es/skills/promessas-da-semana/SKILL.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula6/es/skills/promessas-da-semana/SKILL.md",
           "icone": "arquivo"
         },
         {
           "t": "Catálogo de rutinas",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/es/rotinas/catalogo.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula6/es/rotinas/catalogo.md",
           "icone": "arquivo"
         },
         {
           "t": "Ejemplo de planificación",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/es/exemplos/minhas-rotinas.json",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula6/es/exemplos/minhas-rotinas.json",
           "icone": "arquivo"
         }
       ]

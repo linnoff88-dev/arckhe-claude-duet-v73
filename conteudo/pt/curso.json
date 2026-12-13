@@ -1,36 +1,36 @@
 {
   "id": "claude-duet-v73",
   "lang": "pt-BR",
-  "url": "https://inematds.github.io/claude-duet-v73/",
+  "url": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/",
   "nome": "Claude Duet",
   "sub": "Seu assistente, com você no controle",
   "volta": {
-    "t": "INEMA.CLUB",
-    "href": "https://inema.club/"
+    "t": "ARCKHÉ AI",
+    "href": "https://arckhe/"
   },
   "lado_card": {
     "rot": "Kit gratuito",
     "t": "Modelos para usar no Duet",
     "texto": "Entreviste-se, delimite as aprovações e experimente sua primeira rotina.",
     "link": "Abrir o kit",
-    "href": "https://inematds.github.io/claude-duet-kit/guia/",
-    "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
-    "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
+    "href": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/",
+    "href_en": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/en/",
+    "href_es": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/es/"
   },
-  "rodape": "INEMA.CLUB · conteúdo aberto e gratuito · formato INEMA Learning v7.3<!-- inema-backlink:v1 --><p style=\"display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85\"><a href=\"https://www.inema.club/cursos/399-claude-duet-o-claude-que-adianta-o-trabalho-sem-decidir-por-voce/\" style=\"color:inherit;text-decoration:underline\">Ficha completa deste curso no INEMA.CLUB</a> · <a href=\"https://www.inema.club/aprender-inteligencia-artificial/\" style=\"color:inherit;text-decoration:underline\">Guia: como aprender inteligência artificial</a></p><!-- /inema-backlink:v1 -->",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ AI Learning v7.3<!-- arckhe-backlink:v1 --><p style=\"display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85\"><a href=\"https://linnoff88-dev.github.io/arckhe-claude-duet-v73/cursos/399-claude-duet-o-claude-que-adianta-o-trabalho-sem-decidir-por-voce/\" style=\"color:inherit;text-decoration:underline\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-claude-duet-v73/aprender-inteligencia-artificial/\" style=\"color:inherit;text-decoration:underline\">Guia: como aprender inteligência artificial</a></p><!-- /arckhe-backlink:v1 -->",
   "videos": {},
   "inicio": {
-    "kicker": "Curso gratuito · INEMA Learning",
+    "kicker": "Curso gratuito · ARCKHÉ AI Learning",
     "titulo": "Faça o Claude Duet trabalhar por você com aprovações claras",
     "lead": "Você quer tirar pendências da cabeça sem delegar decisões importantes. Em sete aulas, ensine o Claude Duet onde procurar, o que preparar e quando pedir sua autorização. Comece por um rascunho e revise a primeira semana.",
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Abrir o guia do kit",
-      "href": "https://inematds.github.io/claude-duet-kit/guia/",
-      "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
-      "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
+      "href": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/",
+      "href_en": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/en/",
+      "href_es": "https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/es/"
     },
-    "capa_alt": "Claude Duet · INEMA.CLUB. Caderno, checklist com chave e calendário representam contexto, regras e rotina.",
+    "capa_alt": "Claude Duet · ARCKHÉ AI. Caderno, checklist com chave e calendário representam contexto, regras e rotina.",
     "numeros": [
       {
         "v": "7",
@@ -168,7 +168,7 @@
   },
   "icone": "chat",
   "kit": {
-    "repo": "inematds/claude-duet-kit",
+    "repo": "linnoff88-dev/claude-duet-kit",
     "local": "~/projetos/claude-duet-kit"
   },
   "mapa": {

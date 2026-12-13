@@ -199,17 +199,17 @@
       "links": [
         {
           "t": "Basic rules to copy",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula5/en/regras/regras-base.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula5/en/regras/regras-base.md",
           "icone": "arquivo"
         },
         {
           "t": "Rules by risk level",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula5/en/regras/regras-por-risco.md",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula5/en/regras/regras-por-risco.md",
           "icone": "arquivo"
         },
         {
           "t": "Example for generating rules",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula5/en/exemplos/minhas-regras.json",
+          "href": "https://github.com/linnoff88-dev/claude-duet-kit/blob/aula5/en/exemplos/minhas-regras.json",
           "icone": "arquivo"
         }
       ]

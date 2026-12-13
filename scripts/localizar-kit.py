@@ -7,7 +7,7 @@ import re
 import subprocess
 
 RAIZ = Path(__file__).resolve().parents[1]
-LINK = re.compile(r"(https://github\.com/inematds/claude-duet-kit/blob/(aula\d+)/)(.+)")
+LINK = re.compile(r"(https://github\.com/linnoff88-dev/claude-duet-kit/blob/(aula\d+)/)(.+)")
 ARQUIVO = re.compile(r"^(?:File|Archivo) · (.+) \(tag (aula\d+)\)$")
 
 
