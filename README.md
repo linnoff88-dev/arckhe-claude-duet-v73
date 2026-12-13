@@ -19,6 +19,6 @@ Sete aulas abertas do ARCKHÉ AI Learning v7.3. Aprenda a passar contexto, conec
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/cursos/399-claude-duet-o-claude-que-adianta-o-trabalho-sem-decidir-por-voce/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/)
