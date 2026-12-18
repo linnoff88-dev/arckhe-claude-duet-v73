@@ -1,14 +1,14 @@
 # Claude Duet
 
-[![Curso Claude Duet](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/)
+[![Curso Claude Duet](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/)
 
-**[Português](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/) · [English](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/en/) · [Español](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/es/)**
+**[Português](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/) · [English](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/en/) · [Español](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/es/)**
 
 Sete aulas abertas do ARCKHÉ AI Learning v7.3. Aprenda a passar contexto, conectar fontes autorizadas, definir aprovações, testar habilidades e planejar o ritmo de trabalho do Claude Duet.
 
 ## O processo, do início ao fim
 
-1. 🧠 Abra o [curso](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/) e percorra o mapa das peças.
+1. 🧠 Abra o [curso](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/) e percorra o mapa das peças.
 2. 🧠 Siga as práticas com os arquivos das tags `aula1` a `aula7` no [kit](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/).
 3. ⚙️ Para conferir as saídas localmente, rode `bash captura/capturar.sh ../claude-duet-kit`.
 4. ⚙️ Se atualizar os textos, rode `python3 ~/.agents/skills/formato-curso-v73/scripts/traduzir.py . en es` e `python3 scripts/localizar-kit.py` com as tags do kit atualizadas.
@@ -19,6 +19,6 @@ Sete aulas abertas do ARCKHÉ AI Learning v7.3. Aprenda a passar contexto, conec
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-duet-v73/guia/)
